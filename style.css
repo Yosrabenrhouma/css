@@ -1,0 +1,86 @@
+h1{
+    color: brown;
+    font-family: sans-serif;
+    font-style: oblique;
+    font-size: 35px;
+    text-align: center;
+    background-color: cornsilk;
+    text-decoration: double underline;
+}
+#lien a {
+    display: inline-block;
+    width: 25%;
+
+}
+#lien a:hover{
+    background-color: lightslategray;
+    color :tomato;
+}
+
+#lien{
+    background-color: darkgray;
+    width: 100%;
+}
+header img{
+    border-radius:10px;
+    margin:100px;
+}
+h2{
+    color: darkblue;
+    text-decoration: underline;
+    text-transform: capitalize;
+    text-align: center;
+    
+}
+body{
+    background-color: mistyrose;
+
+}
+p{
+    background-color: rgb(183, 194, 213);
+    color: rgb(22, 25, 28);
+}
+#t1,#t2{
+    background-color: rgb(197, 205, 212);
+    border-style: solid;
+   
+    width: 100%;
+}
+footer{
+    background-color: darkgrey;
+    margin: 10px;
+    padding: 10px;
+}
+#form1{
+    background-color: lightskyblue;
+    border-style: solid;
+}
+label{
+   text-transform: capitalize;
+   font-size: 12px;
+   color: darkred;
+}
+input{
+    border-radius: 15px;
+    color: cornsilk;
+    background-color:rgb(88, 24, 24);
+}
+textarea{
+    border-radius: 20px;
+    background-color: rgb(83, 17, 17);
+    color:white ;
+}
+button{
+    border-radius: 12px;
+    background-color: darkblue;
+    color: white;
+}
+h3{
+   text-decoration: double underline;
+
+   color: rgb(41, 41, 148);
+}
+span{
+    color: rgb(121, 23, 23);
+    text-decoration: dashed underline;
+}
